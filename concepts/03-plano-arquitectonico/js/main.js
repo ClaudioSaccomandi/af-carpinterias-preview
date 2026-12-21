@@ -126,7 +126,7 @@
     if (!boton || !dibujo) return;
     const alternar = () => {
       const abierto = dibujo.classList.toggle('abierto');
-      boton.textContent = abierto ? 'Unir las piezas' : 'Ver despiece';
+      boton.textContent = abierto ? 'Unir las piezas' : 'Separar las piezas';
     };
     boton.addEventListener('click', alternar);
     dibujo.addEventListener('click', alternar);
@@ -152,13 +152,13 @@
       const der = 160 + ancho / 2;
       const techo = (x) => 58 - ((x - izq) / ancho) * 42;
       const modulos = ancho < 190 ? 2 : ancho < 245 ? 3 : 4;
-      const hueco = 5;
-      const w = (ancho - hueco * 2) / modulos;
+      const espacio = 5;
+      const w = (ancho - espacio * 2) / modulos;
 
       grupo.textContent = '';
       svg('path', { class: 'm-muro', d: `M${izq} 180V${techo(izq)}L${der} ${techo(der)}V180M12 180H308` });
       for (let i = 0; i < modulos; i++) {
-        const x = izq + hueco + i * w;
+        const x = izq + espacio + i * w;
         const x2 = x + w;
         const arriba = `M${x} 120V${techo(x) + 6}L${x2} ${techo(x2) + 6}V120Z`;
         svg('path', { class: i % 2 ? 'm-madera' : 'm-mueble', d: arriba });
@@ -171,7 +171,7 @@
         svg('rect', { class: 'm-madera', x, y: 145, width: w, height: 27 });
         svg('path', { class: 'm-manija', d: `M${x + w / 2 - 8} 132h16M${x + w / 2 - 8} 158h16` });
       }
-      svg('path', { class: 'm-mueble', d: `M${izq + hueco} 172H${der - hueco}V180H${izq + hueco}Z` });
+      svg('path', { class: 'm-mueble', d: `M${izq + espacio} 172H${der - espacio}V180H${izq + espacio}Z` });
       svg('path', { class: 'm-cota', d: `M${izq} 186V206M${der} 186V206M${izq} 199H${der}` });
       svg('path', { class: 'm-cota', d: `M${izq + 9} 195L${izq} 199L${izq + 9} 203M${der - 9} 195L${der} 199L${der - 9} 203` });
       svg('rect', { x: 132, y: 192, width: 56, height: 14, fill: '#FDFCF9' });
@@ -340,10 +340,10 @@
       cancelAnimationFrame(pendiente);
       pendiente = requestAnimationFrame(() => {
         lista.classList.add('en-mosaico');
-        const hueco = parseFloat(getComputedStyle(lista).columnGap) || 0;
+        const espacio = parseFloat(getComputedStyle(lista).columnGap) || 0;
         const medidas = tarjetas.filter((t) => !t.li.hidden)
           .map((t) => [t.li, t.li.firstElementChild.getBoundingClientRect().height]);
-        medidas.forEach(([li, alto]) => { li.style.gridRowEnd = 'span ' + Math.ceil((alto + hueco) / 2); });
+        medidas.forEach(([li, alto]) => { li.style.gridRowEnd = 'span ' + Math.ceil((alto + espacio) / 2); });
       });
     };
     if ('ResizeObserver' in window) {

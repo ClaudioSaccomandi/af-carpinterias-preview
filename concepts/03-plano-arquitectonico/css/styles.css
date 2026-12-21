@@ -317,7 +317,7 @@ html.js .recorrido[data-etapa="3"] [data-para="3"] { visibility: visible; opacit
 .filtros button { min-height: 44px; padding: .35rem .9rem; background: var(--papel); border: 1px solid var(--linea-fuerte); font-size: .85rem; font-weight: 500; transition: background-color .2s, color .2s; }
 .filtros button:hover { border-color: var(--tinta); box-shadow: inset 0 -2px 0 var(--cobre); }
 .filtros button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
-.galeria { --hueco: 2.5rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); gap: var(--hueco); align-items: start; list-style: none; margin: 0; padding: 0; }
+.galeria { --espacio: 2.5rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); gap: var(--espacio); align-items: start; list-style: none; margin: 0; padding: 0; }
 .galeria.en-mosaico { grid-auto-rows: 2px; row-gap: 0; }
 .galeria > li { min-width: 0; }
 .tarjeta { display: block; width: 100%; padding: 0; background: var(--blanco); border: 1px solid var(--tinta); text-align: left; }

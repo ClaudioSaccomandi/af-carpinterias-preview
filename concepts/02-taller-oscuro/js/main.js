@@ -45,7 +45,7 @@
   /* ---------- Tonos ---------- */
   var TONOS = {
     claro: ['Tono claro', 'Luminoso y sereno. Acompaña ambientes chicos o con poca luz y deja que el diseño se lea con suavidad.'],
-    miel: ['Miel', 'Dorado y amable. Suma calidez y se lleva bien con los blancos, los verdes apagados y la luz de la tarde.'],
+    miel: ['Miel', 'Dorado y acogedor. Suma calidez y se lleva bien con los blancos, los verdes apagados y la luz de la tarde.'],
     roble: ['Roble', 'Un tono medio y cálido. Tiene presencia sin recargar y combina con facilidad con blancos, negros y metales.'],
     nogal: ['Nogal', 'Profundo y con carácter. Enmarca el ambiente y luce especialmente junto a superficies claras.'],
     oscuro: ['Tono oscuro', 'Sobrio y envolvente. Pide buena iluminación y resalta las líneas rectas y los herrajes a la vista.']
@@ -241,7 +241,7 @@
       if (observador) observador.observe(boton);
     });
 
-    conteo.textContent = visibles.length === 1 ? 'Se muestra 1 imagen.' : 'Se muestran ' + visibles.length + ' imágenes.';
+    conteo.textContent = visibles.length === 1 ? 'Se muestra 1 foto.' : 'Se muestran ' + visibles.length + ' fotos.';
   }
 
   function pintarFiltros() {

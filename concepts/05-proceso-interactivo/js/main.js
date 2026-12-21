@@ -134,7 +134,7 @@
 
   /* ---------------- Capítulo A Medida ---------------- */
   const regulador = $('#ancho');
-  const hueco = $('#hueco');
+  const espacio = $('#espacio');
   const mueble = $('#mueble');
   const cota = $('#cota-valor');
   const secuencia = ['puerta', 'cajones', 'estantes', 'puerta', 'puerta', 'estantes'];
@@ -142,7 +142,7 @@
   function ajustarAncho() {
     const cm = Number(regulador.value);
     const cantidad = Math.max(2, Math.round(cm / 50));
-    hueco.style.setProperty('--ancho', `${(cm / Number(regulador.max)) * 100}%`);
+    espacio.style.setProperty('--ancho', `${(cm / Number(regulador.max)) * 100}%`);
     cota.textContent = `${cm} cm`;
     regulador.setAttribute('aria-valuetext', `${cm} centímetros, ${cantidad} módulos`);
     if (mueble.childElementCount !== cantidad) {

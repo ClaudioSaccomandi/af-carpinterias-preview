@@ -383,7 +383,7 @@ body.sin-desplazamiento { overflow: hidden; }
 .plano { width: 100%; height: auto; fill: none; }
 .plano__guias { stroke: var(--texto); stroke-width: 1; stroke-dasharray: 3 9; opacity: .2; }
 .plano__madera { fill: var(--madera); opacity: .55; }
-.plano__hueco { fill: var(--fondo); }
+.plano__espacio { fill: var(--fondo); }
 .plano__lineas { stroke: var(--texto); stroke-width: 2; }
 .plano__detalles { stroke: var(--acento); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
 .plano__rotulos rect { fill: var(--fondo); }

@@ -366,20 +366,20 @@ section:focus, main:focus { outline: none; }
 .frente--d { grid-area: 1 / 2 / 4 / 3; }
 .frente--d::after { left: 18px; top: 50%; width: 6px; height: 22%; translate: 0 -50%; }
 
-/* Capítulo 3: el hueco a medida */
+/* Capítulo 3: el espacio a medida */
 .capitulo--medida { background: var(--crema-2); }
 .capitulo--medida .nodo:not(.alcanzado) { background: var(--crema-2); }
 .capitulo--medida .puntos li { border-color: #c9b6a5; }
-.hueco {
+.espacio {
   padding: 28px 14px 14px;
   background:
     repeating-linear-gradient(135deg, rgb(42 41 39 / 0.07) 0 1px, transparent 1px 9px),
     var(--papel);
   border: 1px solid var(--borde); border-radius: var(--radio) var(--radio) 0 0;
 }
-.hueco__marco { width: var(--ancho, 66.6%); min-width: 0; margin-inline: auto; }
+.espacio__marco { width: var(--ancho, 66.6%); min-width: 0; margin-inline: auto; }
 @media (prefers-reduced-motion: no-preference) {
-  .hueco__marco { transition: width 0.25s ease-out; }
+  .espacio__marco { transition: width 0.25s ease-out; }
 }
 .mueble {
   display: flex; gap: 3px; height: clamp(220px, 34vw, 320px);

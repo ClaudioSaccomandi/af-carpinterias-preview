@@ -67,19 +67,19 @@
   var DETALLES = {
     veta: {
       categoria: 'Detalle · La veta', titulo: 'La dirección de la veta',
-      nota: 'La misma madera cambia según cómo se oriente: en vertical acompaña la altura y en horizontal alarga la pieza.',
+      nota: 'La misma madera cambia según cómo se oriente: en vertical acompaña la altura y en horizontal alarga la pieza. Imagen ilustrativa.',
       src: 'img/detalle-veta.webp',
       alt: 'Ilustración de dos tablas de madera, una con la veta vertical y otra con la veta horizontal'
     },
     canto: {
       categoria: 'Detalle · El canto', titulo: 'El borde de cada tablero',
-      nota: 'El canto se ve y se toca a diario. Un borde prolijo y parejo hace a la terminación de todo el mueble.',
+      nota: 'El canto se ve y se toca a diario. Un borde prolijo y parejo hace a la terminación de todo el mueble. Imagen ilustrativa.',
       src: 'img/detalle-canto.webp',
       alt: 'Ilustración de la esquina de un tablero de madera con sus cantos'
     },
     union: {
       categoria: 'Detalle · La unión', titulo: 'Donde dos piezas se encuentran',
-      nota: 'En una unión de cola de milano las piezas se traban entre sí. Es un ejemplo clásico de cómo un encuentro puede ser parte del diseño.',
+      nota: 'En una unión de cola de milano las piezas se traban entre sí. Es un ejemplo clásico de cómo un encuentro puede ser parte del diseño. Imagen ilustrativa.',
       src: 'img/detalle-union.webp',
       alt: 'Ilustración de una unión de cola de milano entre dos piezas de madera'
     }
@@ -89,7 +89,7 @@
     'ejecucion en obra': 'Un momento de la fabricación o del montaje, antes de terminar la obra.',
     'detalles y terminaciones': 'Una mirada de cerca a encuentros, interiores y superficies de madera.'
   };
-  var NOTA_GENERAL = 'Una pieza de carpintería pensada en relación con el espacio que la recibe.';
+  var NOTA_GENERAL = 'Un trabajo de carpintería pensado para el espacio que lo recibe.';
 
   var ficha = $('#ficha');
   var fichaImagen = $('#ficha-imagen');
@@ -182,8 +182,8 @@
 
   // Mosaico bento: las destacadas ocupan dos tercios y cada tarjeta toma el alto de su foto.
   function acomodar(li) {
-    var hueco = parseFloat(getComputedStyle(galeria).columnGap) || 16;
-    li.style.gridRowEnd = 'span ' + Math.ceil((li.firstElementChild.offsetHeight + hueco) / 2);
+    var espacio = parseFloat(getComputedStyle(galeria).columnGap) || 16;
+    li.style.gridRowEnd = 'span ' + Math.ceil((li.firstElementChild.offsetHeight + espacio) / 2);
   }
   var observador = window.ResizeObserver ? new ResizeObserver(function (entradas) {
     entradas.forEach(function (en) { if (en.target.parentElement) acomodar(en.target.parentElement); });
@@ -335,11 +335,11 @@
   var tonoInicial = $('input[name="tono"]:checked');
   if (tonoInicial) comparador.dataset.tono = tonoInicial.value;
 
-  /* ---------- A medida: ancho del mueble en el hueco ---------- */
+  /* ---------- A medida: ancho del mueble en el espacio ---------- */
   var ancho = $('#ancho-nicho');
   function fijarAncho() {
     $('.nicho').style.setProperty('--ancho-mueble', ancho.value + '%');
-    ancho.setAttribute('aria-valuetext', ancho.value === '100' ? 'El mueble ocupa todo el hueco' : 'Ancho del mueble: ' + ancho.value + ' por ciento del hueco');
+    ancho.setAttribute('aria-valuetext', ancho.value === '100' ? 'El mueble ocupa todo el espacio' : 'Ancho del mueble: ' + ancho.value + ' por ciento del espacio');
   }
   ancho.addEventListener('input', fijarAncho);
   fijarAncho();
