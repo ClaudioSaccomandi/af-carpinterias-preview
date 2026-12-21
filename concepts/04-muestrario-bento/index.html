@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AF Carpinterías · Carpintería a medida · Diseño y calidad</title>
+  <meta name="description" content="AF Carpinterías: carpintería y muebles a medida, con diseño y terminaciones de calidad. Conocé el muestrario y escribinos.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F1E8E1">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/gallery-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera__barra">
+      <a class="marca" href="#inicio">
+        <img class="marca__emblema" src="../../assets/logo/emblem-mark.png" alt="" width="411" height="498">
+        <span class="marca__nombre">AF Carpinterías</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#pilares">Pilares</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#terminaciones">Terminaciones</a>
+        <a class="boton boton--carbon boton--chico" href="#contactenos">Contáctenos</a>
+      </nav>
+      <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu-movil">
+        <span class="abrir-menu__icono" aria-hidden="true"></span>
+        <span>Menú</span>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="panel menu" id="menu-movil" aria-label="Menú principal">
+    <div class="panel__caja">
+      <div class="panel__encabezado">
+        <span class="marca__nombre">AF Carpinterías</span>
+        <button class="cerrar" type="button" data-cerrar>Cerrar <span aria-hidden="true">✕</span></button>
+      </div>
+      <nav aria-label="Menú móvil">
+        <ul class="menu__lista">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#pilares">Pilares</a></li>
+          <li><a href="#trabajos">Trabajos</a></li>
+          <li><a href="#terminaciones">Terminaciones</a></li>
+          <li><a href="#contactenos">Contáctenos</a></li>
+        </ul>
+      </nav>
+      <p class="menu__lema">Diseño • Calidad • A Medida</p>
+    </div>
+  </dialog>
+
+  <main id="contenido">
+
+    <!-- ============ INICIO ============ -->
+    <section class="seccion inicio" id="inicio" aria-labelledby="titulo-inicio">
+      <div class="bento bento--inicio">
+
+        <div class="celda celda--protagonista">
+          <div class="protagonista">
+            <div class="protagonista__texto">
+              <p class="rotulo">Carpintería y muebles a medida</p>
+              <h1 id="titulo-inicio">Carpintería a medida, pensada hasta el último canto.</h1>
+              <p class="bajada">En AF Carpinterías trabajamos el diseño y la terminación de cada mueble según el espacio que lo va a recibir.</p>
+              <div class="acciones">
+                <a class="boton boton--carbon" href="#contactenos">Contáctenos</a>
+                <a class="boton boton--linea" href="#trabajos">Ver trabajos</a>
+              </div>
+            </div>
+            <div class="listones" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="celda celda--foto">
+          <picture>
+            <source type="image/webp" srcset="../../assets/gallery/rincon-obra-terminada-02-800.webp 800w, ../../assets/gallery/rincon-obra-terminada-02-1600.webp 1600w" sizes="(max-width: 1020px) 94vw, 58vw">
+            <img src="../../assets/gallery/rincon-obra-terminada-02-1600.jpg" srcset="../../assets/gallery/rincon-obra-terminada-02-800.jpg 800w, ../../assets/gallery/rincon-obra-terminada-02-1600.jpg 1600w" sizes="(max-width: 1020px) 94vw, 58vw" width="1600" height="900" alt="Vista frontal del Bar El Rincón Cultural terminado, con cielorraso curvo de madera, mesas y mostrador con vitrina" fetchpriority="high">
+          </picture>
+          <figcaption><b>Bar El Rincón Cultural</b> <span>Obra terminada · Diciembre de 2026</span></figcaption>
+        </figure>
+
+        <div class="celda celda--logo">
+          <div class="logo-recorte">
+            <img src="../../assets/logo/logo-transparent-dark.png" alt="AF Carpinterías. Diseño, calidad, a medida" width="1254" height="1254">
+          </div>
+        </div>
+
+        <div class="celda celda--muestras">
+          <div class="muestras__titulo">
+            <h2 class="titulo-celda">Muestrario</h2>
+            <p>Tocá una muestra para ver el detalle.</p>
+          </div>
+          <div class="muestras">
+            <button class="muestra muestra--1" type="button" data-detalle="veta" aria-haspopup="dialog">
+              <img src="img/detalle-veta.webp" alt="" width="1200" height="1200">
+              <span>La veta</span>
+            </button>
+            <button class="muestra muestra--2" type="button" data-detalle="canto" aria-haspopup="dialog">
+              <img src="img/detalle-canto.webp" alt="" width="1200" height="1200">
+              <span>El canto</span>
+            </button>
+            <button class="muestra muestra--3" type="button" data-detalle="union" aria-haspopup="dialog">
+              <img src="img/detalle-union.webp" alt="" width="1200" height="1200">
+              <span>La unión</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="celda celda--lema celda--carbon">
+          <p class="lema">
+            <span>Diseño</span> <i aria-hidden="true">•</i>
+            <span>Calidad</span> <i aria-hidden="true">•</i>
+            <span>A Medida</span>
+          </p>
+        </div>
+
+        <a class="celda celda--invitacion celda--roble" href="#contactenos">
+          <span class="invitacion__texto">¿Qué espacio querés resolver?</span>
+          <span class="invitacion__accion">Contanos <span class="flecha" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ PILARES ============ -->
+    <section class="seccion" id="pilares" aria-labelledby="titulo-pilares">
+      <header class="seccion__encabezado">
+        <p class="rotulo">Cómo trabajamos</p>
+        <h2 id="titulo-pilares">Del diseño a la medida justa.</h2>
+        <p>Tres ideas que forman el lema de la casa y que se miran juntas en cada mueble.</p>
+      </header>
+
+      <ol class="bento bento--pilares">
+        <li class="celda pilar pilar--diseno revelar">
+          <div class="pilar__interior">
+            <div class="pilar__texto">
+              <span class="pilar__numero" aria-hidden="true">01</span>
+              <h3>Diseño</h3>
+              <p>Antes de cortar, se piensa: proporciones, líneas, manijas y cómo conversa el mueble con el resto del ambiente.</p>
+            </div>
+            <svg class="dibujo dibujo--diseno" viewBox="0 0 400 260" aria-hidden="true" focusable="false">
+              <g class="dibujo__guias">
+                <path d="M20 40H380M20 215H380M60 14V246M340 14V246"/>
+              </g>
+              <g class="dibujo__lineas">
+                <path pathLength="1" d="M60 80H340V200H60Z"/>
+                <path pathLength="1" d="M153 80V200M247 80V200"/>
+                <path pathLength="1" d="M75 200V215M325 200V215"/>
+                <path pathLength="1" d="M141 125V155M165 125V155M259 125V155"/>
+                <path pathLength="1" d="M95 80C90 62 100 50 106 46C112 50 122 62 117 80M106 46V22M106 36l12-12M106 32l-10-10"/>
+                <path pathLength="1" d="M230 80V70H300V80M236 70V62H290V70"/>
+              </g>
+              <g class="dibujo__cota">
+                <path d="M60 232H340M60 225V239M340 225V239"/>
+              </g>
+            </svg>
+          </div>
+        </li>
+
+        <li class="celda pilar pilar--calidad celda--carbon revelar">
+          <div class="pilar__interior">
+            <div class="pilar__texto">
+              <span class="pilar__numero" aria-hidden="true">02</span>
+              <h3>Calidad</h3>
+              <p>La terminación es lo que se ve de cerca y lo que se toca todos los días. Por eso se cuida cada unión, cada canto y cada superficie.</p>
+              <button class="enlace-detalle" type="button" data-detalle="union" aria-haspopup="dialog">Ver el detalle de una unión <span aria-hidden="true">→</span></button>
+            </div>
+            <div class="ensamble" aria-hidden="true">
+              <span class="ensamble__a"></span>
+              <span class="ensamble__b"></span>
+            </div>
+          </div>
+        </li>
+
+        <li class="celda pilar pilar--medida revelar">
+          <div class="pilar__interior">
+            <div class="pilar__texto">
+              <span class="pilar__numero" aria-hidden="true">03</span>
+              <h3>A Medida</h3>
+              <p>Cada pared, rincón y altura es distinto. El mueble se dibuja para ese lugar y no al revés.</p>
+            </div>
+            <div class="nicho">
+              <div class="nicho__pared" aria-hidden="true">
+                <div class="nicho__mueble"><span></span><span></span><span></span></div>
+              </div>
+              <label class="nicho__control">
+                <span>Probá el ancho</span>
+                <input type="range" id="ancho-nicho" min="45" max="100" value="72" aria-valuetext="Ancho del mueble: 72 por ciento del hueco">
+              </label>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ TRABAJOS ============ -->
+    <section class="seccion" id="trabajos" aria-labelledby="titulo-trabajos">
+      <header class="seccion__encabezado">
+        <p class="rotulo">Trabajos</p>
+        <h2 id="titulo-trabajos">Bar El Rincón Cultural.</h2>
+        <p>Fotos reales de la obra, un bar y café en un centro comercial, diciembre de 2026. Tocá una foto para abrir su ficha. Más adelante se van a sumar otros trabajos.</p>
+      </header>
+
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar las fotos de la obra"></div>
+      <p class="solo-lectores" id="estado-galeria" role="status"></p>
+      <ul class="galeria" id="galeria"></ul>
+      <noscript><p class="aviso">Para ver los trabajos necesitás tener activado JavaScript.</p></noscript>
+    </section>
+
+    <!-- ============ TERMINACIONES ============ -->
+    <section class="seccion" id="terminaciones" aria-labelledby="titulo-terminaciones">
+      <header class="seccion__encabezado">
+        <p class="rotulo">Comparador de terminaciones</p>
+        <h2 id="titulo-terminaciones">Mate o satinado.</h2>
+        <p>Deslizá la línea para comparar. Cambiá el tono de la madera y mové la luz para ver cómo responde cada acabado.</p>
+      </header>
+
+      <div class="bento bento--comparador">
+        <figure class="celda celda--comparador revelar">
+          <div class="comparador" id="comparador" data-tono="medio">
+            <div class="escena escena--satinado" aria-hidden="true">
+              <div class="escena__piso"></div>
+              <div class="mueble">
+                <div class="mueble__tapa"></div>
+                <div class="mueble__cuerpo">
+                  <span class="puerta"></span><span class="puerta"></span><span class="puerta"></span><span class="puerta"></span>
+                </div>
+                <div class="mueble__patas"></div>
+              </div>
+              <div class="escena__objetos"><span class="jarron"></span><span class="libros"></span></div>
+            </div>
+            <div class="escena escena--mate" aria-hidden="true">
+              <div class="escena__piso"></div>
+              <div class="mueble">
+                <div class="mueble__tapa"></div>
+                <div class="mueble__cuerpo">
+                  <span class="puerta"></span><span class="puerta"></span><span class="puerta"></span><span class="puerta"></span>
+                </div>
+                <div class="mueble__patas"></div>
+              </div>
+              <div class="escena__objetos"><span class="jarron"></span><span class="libros"></span></div>
+            </div>
+            <span class="etiqueta etiqueta--mate" aria-hidden="true">Mate</span>
+            <span class="etiqueta etiqueta--satinado" aria-hidden="true">Satinado</span>
+            <input class="comparador__rango" id="rango-comparador" type="range" min="0" max="100" value="50" step="1" aria-label="Línea de comparación entre mate y satinado" aria-valuetext="Mate 50 por ciento, satinado 50 por ciento">
+            <span class="comparador__linea" aria-hidden="true"><span class="comparador__manija">‹ ›</span></span>
+          </div>
+          <figcaption>Comparación ilustrativa. El resultado real depende de la madera, el producto y la luz de cada ambiente.</figcaption>
+        </figure>
+
+        <div class="celda celda--controles revelar">
+          <div class="vistas" role="group" aria-label="Vista rápida">
+            <button type="button" data-posicion="100" aria-pressed="false">Mate</button>
+            <button type="button" data-posicion="50" aria-pressed="true">Mitad y mitad</button>
+            <button type="button" data-posicion="0" aria-pressed="false">Satinado</button>
+          </div>
+          <fieldset class="tonos">
+            <legend>Tono de la madera</legend>
+            <label><input type="radio" name="tono" value="claro"><span class="tono tono--claro"></span>Claro</label>
+            <label><input type="radio" name="tono" value="medio" checked><span class="tono tono--medio"></span>Medio</label>
+            <label><input type="radio" name="tono" value="oscuro"><span class="tono tono--oscuro"></span>Oscuro</label>
+          </fieldset>
+          <label class="luz">
+            <span>Dirección de la luz</span>
+            <input type="range" id="rango-luz" min="0" max="100" value="62">
+          </label>
+        </div>
+
+        <div class="celda acabado acabado--mate revelar">
+          <h3>Mate</h3>
+          <p>Refleja poca luz. La veta se ve pareja desde casi cualquier ángulo y el conjunto resulta sereno.</p>
+        </div>
+        <div class="celda acabado acabado--satinado celda--carbon revelar">
+          <h3>Satinado</h3>
+          <p>Tiene un brillo suave. La luz dibuja un reflejo y el color de la madera se percibe más profundo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTÁCTENOS ============ -->
+    <section class="seccion" id="contactenos" aria-labelledby="titulo-contacto">
+      <header class="seccion__encabezado">
+        <p class="rotulo">Escribinos</p>
+        <h2 id="titulo-contacto">Contáctenos</h2>
+        <p>Contanos qué tenés en mente. Los campos con asterisco (*) son obligatorios.</p>
+      </header>
+
+      <div class="bento bento--contacto">
+        <div class="celda celda--formulario">
+          <noscript><p class="aviso">El formulario necesita JavaScript para funcionar. Activalo en tu navegador y volvé a cargar la página.</p></noscript>
+          <form id="formulario" class="formulario" novalidate>
+            <div class="campo">
+              <label for="nombre">Nombre *</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="error-nombre">
+              <p class="error" id="error-nombre" hidden></p>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo electrónico *</label>
+              <input id="correo" name="correo" type="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="error-correo">
+              <p class="error" id="error-correo" hidden></p>
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono / WhatsApp <small>(opcional)</small></label>
+              <input id="telefono" name="telefono" type="tel" autocomplete="tel">
+            </div>
+            <div class="campo">
+              <label for="espacio">Tipo de espacio</label>
+              <select id="espacio" name="espacio">
+                <option value="">Elegí una opción</option>
+                <option>Cocinas</option>
+                <option>Vestidores y placares</option>
+                <option>Living</option>
+                <option>Dormitorios</option>
+                <option>Baños</option>
+                <option>Espacios de trabajo</option>
+                <option>Local comercial</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="campo campo--ancho">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="Contanos qué necesitás" required aria-describedby="error-mensaje"></textarea>
+              <p class="error" id="error-mensaje" hidden></p>
+            </div>
+            <div class="trampa" aria-hidden="true">
+              <label for="botcheck">No completes este campo</label>
+              <input id="botcheck" name="botcheck" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="campo--ancho formulario__pie">
+              <button class="boton boton--carbon" type="submit" id="enviar" disabled>Enviar consulta</button>
+              <p>Consultas por correo o WhatsApp · Datos de contacto a confirmar</p>
+            </div>
+          </form>
+
+          <div class="resultado" id="resultado" role="status" tabindex="-1" hidden>
+            <p class="resultado__texto" id="resultado-texto"></p>
+            <div class="acciones" id="resultado-acciones" hidden>
+              <a class="boton boton--carbon" id="abrir-correo" href="mailto:">Abrir mi correo</a>
+              <button class="boton boton--linea" type="button" id="copiar">Copiar la consulta</button>
+            </div>
+            <p class="resultado__nota" id="resultado-nota" role="status"></p>
+          </div>
+        </div>
+
+        <div class="celda celda--datos celda--carbon">
+          <h3>Datos de contacto</h3>
+          <dl>
+            <div><dt>Correo</dt><dd>a confirmar</dd></div>
+            <div><dt>WhatsApp</dt><dd>a confirmar</dd></div>
+            <div><dt>Zona de trabajo</dt><dd>a confirmar</dd></div>
+          </dl>
+        </div>
+
+        <div class="celda celda--guia">
+          <h3>Para tu mensaje</h3>
+          <ul>
+            <li>Qué mueble o espacio es.</li>
+            <li>Las medidas aproximadas, si las tenés.</li>
+            <li>Algún estilo, color o referencia que te guste.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <img src="../../assets/logo/emblem-mark-light.png" alt="" width="411" height="498" loading="lazy">
+    <p class="pie__firma">AF Carpinterías · <span>Diseño • Calidad • A Medida</span></p>
+    <a href="../../index.html">← Todos los conceptos</a>
+  </footer>
+
+  <dialog class="panel ficha" id="ficha" aria-labelledby="ficha-titulo">
+    <div class="panel__caja">
+      <div class="panel__encabezado">
+        <p class="rotulo" id="ficha-categoria"></p>
+        <button class="cerrar" type="button" data-cerrar>Cerrar <span aria-hidden="true">✕</span></button>
+      </div>
+      <div class="ficha__imagen" id="ficha-imagen"></div>
+      <h2 id="ficha-titulo"></h2>
+      <p class="ficha__nota" id="ficha-nota"></p>
+      <button class="boton boton--carbon" type="button" id="ficha-consultar">Consultar por este espacio</button>
+      <div class="ficha__paso" id="ficha-paso">
+        <button type="button" id="ficha-anterior"><span aria-hidden="true">←</span> Anterior</button>
+        <span id="ficha-conteo" aria-live="polite"></span>
+        <button type="button" id="ficha-siguiente">Siguiente <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

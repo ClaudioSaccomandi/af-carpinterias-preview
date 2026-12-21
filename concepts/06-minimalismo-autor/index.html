@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>AF Carpinterías · Diseño, calidad y muebles a medida</title>
+  <meta name="description" content="AF Carpinterías: carpintería argentina especializada en terminaciones de calidad y diseños con estilo, hechos a medida para cada espacio.">
+  <meta name="theme-color" content="#F5F1EC">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/gallery-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a class="marca" href="#portada">
+      <img src="../../assets/logo/emblem-mark.png" alt="" width="411" height="498">
+      <span>AF Carpinterías</span>
+    </a>
+    <nav class="nav-escritorio" aria-label="Principal">
+      <ul>
+        <li><a href="#carpinteria">La carpintería</a></li>
+        <li><a href="#pilares">Pilares</a></li>
+        <li><a href="#trabajos">Trabajos</a></li>
+        <li><a href="#contactenos">Contáctenos</a></li>
+      </ul>
+    </nav>
+    <button class="boton-menu" type="button" aria-expanded="false" aria-controls="menu" aria-haspopup="dialog">
+      <span class="boton-menu__lineas" aria-hidden="true"></span>
+      <span>Menú</span>
+    </button>
+  </header>
+
+  <dialog class="menu" id="menu" aria-label="Menú de navegación">
+    <div class="menu__panel">
+      <div class="menu__cabecera">
+        <img src="../../assets/logo/emblem-mark.png" alt="" width="411" height="498">
+        <button class="menu__cerrar" type="button">Cerrar <span aria-hidden="true">×</span></button>
+      </div>
+      <nav aria-label="Menú">
+        <ul>
+          <li><a href="#portada">Inicio</a></li>
+          <li><a href="#carpinteria">La carpintería</a></li>
+          <li><a href="#pilares">Pilares</a></li>
+          <li><a href="#trabajos">Trabajos</a></li>
+          <li><a href="#contactenos">Contáctenos</a></li>
+        </ul>
+      </nav>
+      <p class="menu__lema">Diseño • Calidad • A medida</p>
+    </div>
+  </dialog>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- Portada -->
+    <section class="portada" id="portada" aria-labelledby="titulo-portada" tabindex="-1">
+      <div class="monumento" aria-hidden="true">
+        <span class="monumento__letra monumento__letra--a">A</span>
+        <span class="monumento__letra monumento__letra--f">F</span>
+      </div>
+
+      <div class="portada__texto">
+        <p class="portada__sobre">AF Carpinterías <span aria-hidden="true">—</span> Argentina</p>
+        <h1 id="titulo-portada" class="cinetico">
+          <span class="linea"><span class="palabra">Cada</span> <span class="palabra">mueble,</span></span>
+          <span class="linea linea--sangria"><span class="palabra">a</span> <span class="palabra">la</span> <span class="palabra"><em>medida</em></span></span>
+          <span class="linea"><span class="palabra">de</span> <span class="palabra">su</span> <span class="palabra">lugar.</span></span>
+        </h1>
+        <div class="portada__pie">
+          <p class="portada__bajada">Carpintería especializada en terminaciones de calidad y diseños con estilo, hechos a medida para cada espacio.</p>
+          <div class="portada__acciones">
+            <a class="boton" href="#trabajos">Ver los trabajos</a>
+            <a class="enlace" href="#contactenos">Escribinos</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="portada__obra">
+        <picture>
+          <source type="image/webp" srcset="../../assets/gallery/rincon-obra-terminada-02-800.webp 800w, ../../assets/gallery/rincon-obra-terminada-02-1600.webp 1600w" sizes="(max-width: 999px) 92vw, 52vw">
+          <img src="../../assets/gallery/rincon-obra-terminada-02-1600.jpg" srcset="../../assets/gallery/rincon-obra-terminada-02-800.jpg 800w, ../../assets/gallery/rincon-obra-terminada-02-1600.jpg 1600w" sizes="(max-width: 999px) 92vw, 52vw" width="1600" height="900" alt="Vista frontal del Bar El Rincón Cultural terminado, con cielorraso curvo de madera, mesas y mostrador con vitrina" fetchpriority="high">
+        </picture>
+        <figcaption><span>Bar El Rincón Cultural</span> <small>Obra terminada · Diciembre de 2026</small></figcaption>
+      </figure>
+
+      <div class="portada__umbral">
+        <p class="lema">
+          <span>Diseño</span><i aria-hidden="true">•</i><span>Calidad</span><i aria-hidden="true">•</i><span>A medida</span>
+        </p>
+        <span class="tablero" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- AF Carpinterías -->
+    <section class="casa seccion" id="carpinteria" aria-labelledby="titulo-carpinteria" tabindex="-1">
+      <header class="rotulo">
+        <span class="rotulo__numero" aria-hidden="true">01</span>
+        <h2 id="titulo-carpinteria">AF Carpinterías</h2>
+      </header>
+      <div class="casa__cuerpo">
+        <div class="casa__texto revela">
+          <p class="casa__grande">Somos una carpintería argentina. Trabajamos el diseño y la terminación con el mismo cuidado, para que cada mueble se vea propio del lugar donde está.</p>
+          <p>Cada ambiente tiene sus medidas, su luz y su manera de usarse. Desde ahí partimos: un estilo sobrio, líneas claras y muebles hechos a medida.</p>
+        </div>
+        <figure class="casa__logo revela">
+          <div class="casa__marco">
+            <img src="../../assets/logo/logo-transparent-dark.png" alt="Logo de AF Carpinterías: diseño, calidad, a medida" width="1254" height="1254" loading="lazy">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Pilares -->
+    <section class="pilares seccion" id="pilares" aria-labelledby="titulo-pilares" tabindex="-1">
+      <header class="rotulo">
+        <span class="rotulo__numero" aria-hidden="true">02</span>
+        <h2 id="titulo-pilares">Pilares</h2>
+        <p>Las tres palabras del lema, en el orden en que las pensamos.</p>
+      </header>
+
+      <div class="pilares__cuerpo">
+        <div class="pilares__lista" aria-label="Elegí un pilar"></div>
+
+        <div class="pilares__paneles">
+          <article class="pilar" id="pilar-diseno" data-nombre="Diseño">
+            <svg class="pilar__dibujo" viewBox="0 0 320 240" aria-hidden="true" focusable="false">
+              <path class="fino" d="M40 200V52H280V200M40 112H280M120 112V200M200 112V200M160 52V112"/>
+              <path d="M20 200H300"/>
+              <path class="fino" d="M40 28H280M40 20V36M280 20V36"/>
+              <path class="roble" d="M100 156v18M140 156v18M220 156v18M148 74v18M172 74v18"/>
+            </svg>
+            <div class="pilar__texto">
+              <h3>Diseño</h3>
+              <p class="pilar__frase">Antes que la madera, el dibujo.</p>
+              <p>Proporciones, líneas y distribución pensadas según el lugar y el uso que va a tener cada mueble.</p>
+            </div>
+          </article>
+
+          <article class="pilar" id="pilar-calidad" data-nombre="Calidad">
+            <svg class="pilar__dibujo" viewBox="0 0 320 240" aria-hidden="true" focusable="false">
+              <path d="M30 60H200V92H168V116H200V148H168V172H200V204H30Z"/>
+              <path class="roble-relleno" d="M222 60H290V204H222V172H190V148H222V116H190V92H222Z"/>
+              <path class="fino" d="M30 36H200M30 28V44M200 28V44M222 36H290M222 28V44M290 28V44"/>
+            </svg>
+            <div class="pilar__texto">
+              <h3>Calidad</h3>
+              <p class="pilar__frase">Lo que se ve de cerca.</p>
+              <p>La terminación se mira y se toca todos los días: cantos, uniones, encuentros y superficies merecen el mismo cuidado que el conjunto.</p>
+            </div>
+          </article>
+
+          <article class="pilar" id="pilar-medida" data-nombre="A medida">
+            <svg class="pilar__dibujo" viewBox="0 0 320 240" aria-hidden="true" focusable="false">
+              <path d="M36 22 42 212H284L276 30Z"/>
+              <path class="roble-relleno" d="M56 78H264V196H56Z"/>
+              <path class="fino" d="M56 118H264M56 157H264M125 78V196M195 78V196"/>
+              <path class="fino" d="M56 56H264M56 48V64M264 48V64"/>
+            </svg>
+            <div class="pilar__texto">
+              <h3>A medida</h3>
+              <p class="pilar__frase">Hecho para ese lugar.</p>
+              <p>Cada espacio tiene su ancho, su altura, sus rincones y paredes que no siempre están a escuadra. El mueble se ajusta a todo eso.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trabajos -->
+    <section class="trabajos seccion" id="trabajos" aria-labelledby="titulo-trabajos" tabindex="-1">
+      <header class="rotulo">
+        <span class="rotulo__numero" aria-hidden="true">03</span>
+        <h2 id="titulo-trabajos">Trabajos</h2>
+        <p><strong class="proyecto">Bar El Rincón Cultural</strong> Fotos reales de la obra, un bar y café en un centro comercial, diciembre de 2026. Recorrelas con las flechas, el teclado o deslizando, y tocá una para verla en grande. Más adelante se van a sumar otros trabajos.</p>
+      </header>
+
+      <div class="filtros" role="group" aria-label="Filtrar las fotos de la obra"></div>
+      <p class="visualmente-oculto" data-estado role="status"></p>
+
+      <div class="sala-barra">
+        <div class="vistas" role="group" aria-label="Forma de ver las fotos">
+          <button type="button" data-vista="sala" aria-pressed="true">Sala</button>
+          <button type="button" data-vista="indice" aria-pressed="false">Índice</button>
+        </div>
+        <div class="controles">
+          <p class="contador"><span class="visualmente-oculto">Foto </span><span data-actual>01</span><span class="contador__barra" aria-hidden="true"><i></i></span><span class="visualmente-oculto"> de </span><span data-total>01</span></p>
+          <button class="flecha" type="button" data-paso="-1" aria-label="Foto anterior" aria-controls="sala"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+          <button class="flecha" type="button" data-paso="1" aria-label="Foto siguiente" aria-controls="sala"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+
+      <div class="sala" id="sala" tabindex="0" role="region" aria-label="Exposición de trabajos. Usá las flechas izquierda y derecha para recorrerla." data-vista="sala">
+        <ol class="sala__lista"></ol>
+      </div>
+      <noscript><p class="aviso-js">Para ver la galería de trabajos necesitás tener JavaScript activado.</p></noscript>
+    </section>
+
+    <!-- Contáctenos -->
+    <section class="contacto" id="contactenos" aria-labelledby="titulo-contacto" tabindex="-1">
+      <div class="contacto__marco" aria-hidden="true">AF</div>
+      <div class="contacto__interior">
+        <div class="contacto__info">
+          <header class="rotulo">
+            <span class="rotulo__numero" aria-hidden="true">04</span>
+            <h2 id="titulo-contacto">Contáctenos</h2>
+          </header>
+          <p class="contacto__intro">Contanos qué espacio querés resolver y qué tenés en mente. Si ya tenés medidas o alguna referencia, sumalas al mensaje.</p>
+          <dl class="datos">
+            <div><dt>Correo</dt><dd>a confirmar</dd></div>
+            <div><dt>WhatsApp</dt><dd>a confirmar</dd></div>
+            <div><dt>Zona de trabajo</dt><dd>a confirmar</dd></div>
+          </dl>
+          <p class="datos__nota">Consultas por correo o WhatsApp · Datos de contacto a confirmar</p>
+        </div>
+
+        <div class="contacto__formulario">
+          <noscript><p class="aviso-js">El formulario necesita JavaScript para funcionar. Activalo en tu navegador para enviar tu consulta.</p></noscript>
+          <form id="formulario" novalidate>
+            <p class="obligatorios">Los campos marcados con <span aria-hidden="true">*</span><span class="visualmente-oculto">asterisco</span> son obligatorios.</p>
+            <div class="campo">
+              <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
+              <input id="nombre" name="name" type="text" autocomplete="name" required aria-describedby="error-nombre">
+              <p class="error" id="error-nombre"></p>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input id="correo" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" required aria-describedby="error-correo">
+              <p class="error" id="error-correo"></p>
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono / WhatsApp <small>(opcional)</small></label>
+              <input id="telefono" name="phone" type="tel" inputmode="tel" autocomplete="tel">
+            </div>
+            <div class="campo">
+              <label for="espacio">Tipo de espacio</label>
+              <select id="espacio" name="tipo_de_espacio">
+                <option value="">Elegí una opción</option>
+                <option value="Cocinas">Cocinas</option>
+                <option value="Vestidores y placares">Vestidores y placares</option>
+                <option value="Living">Living</option>
+                <option value="Dormitorios">Dormitorios</option>
+                <option value="Baños">Baños</option>
+                <option value="Espacios de trabajo">Espacios de trabajo</option>
+                <option value="Local comercial">Local comercial</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+            <div class="campo campo--ancho">
+              <label for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+              <textarea id="mensaje" name="message" rows="4" required placeholder="Contanos qué necesitás" aria-describedby="error-mensaje"></textarea>
+              <p class="error" id="error-mensaje"></p>
+            </div>
+            <div class="trampa" aria-hidden="true">
+              <label for="botcheck">No completes este campo</label>
+              <input id="botcheck" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="campo--ancho enviar">
+              <button class="boton boton--claro" type="submit" disabled>Enviar consulta</button>
+              <p class="estado" role="status" aria-live="polite"></p>
+            </div>
+            <div class="campo--ancho alternativa" hidden tabindex="-1">
+              <p class="alternativa__texto"></p>
+              <p class="alternativa__nota">Nuestro correo todavía está a confirmar: por ahora vas a tener que completar el destinatario.</p>
+              <div class="alternativa__acciones">
+                <a class="boton boton--claro" data-mailto href="mailto:">Abrir mi correo</a>
+                <button class="enlace enlace--claro" type="button" data-copiar>Copiar el texto</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>AF Carpinterías · DISEÑO • CALIDAD • A MEDIDA</p>
+    <a href="../../index.html"><span aria-hidden="true">←</span> Todos los conceptos</a>
+  </footer>
+
+  <dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+    <div class="visor__marco">
+      <div class="visor__barra">
+        <p class="visor__cuenta" aria-live="polite"></p>
+        <button type="button" class="visor__cerrar" data-cerrar>Cerrar <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="visor__escena"></div>
+      <div class="visor__ficha">
+        <button class="flecha" type="button" data-visor-paso="-1" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+        <div class="visor__datos">
+          <h2 id="visor-titulo"></h2>
+          <p class="visor__categoria"></p>
+          <button type="button" class="enlace" data-consultar>Consultar por un trabajo así</button>
+        </div>
+        <button class="flecha" type="button" data-visor-paso="1" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

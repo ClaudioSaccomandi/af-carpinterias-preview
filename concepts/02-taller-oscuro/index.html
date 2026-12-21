@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="es-AR" data-luz="calida" data-tono="roble">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>AF Carpinterías · Muebles y carpintería a medida</title>
+  <meta name="description" content="AF Carpinterías: carpintería y muebles a medida, con diseño cuidado y terminaciones de calidad. Diseño, calidad, a medida.">
+  <meta name="theme-color" content="#141210">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script>
+    // Aplica la atmósfera guardada antes de pintar, para evitar destellos.
+    (function () {
+      var raiz = document.documentElement;
+      raiz.classList.add('js');
+      try {
+        var luz = localStorage.getItem('af-taller-luz');
+        var tono = localStorage.getItem('af-taller-tono');
+        if (luz === 'natural' || luz === 'calida') raiz.setAttribute('data-luz', luz);
+        if (/^(claro|miel|roble|nogal|oscuro)$/.test(tono)) raiz.setAttribute('data-tono', tono);
+      } catch (e) { /* almacenamiento no disponible */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera" data-cabecera>
+    <a class="marca" href="#inicio">
+      <img src="../../assets/logo/emblem-mark-light.png" alt="" width="411" height="498">
+      <span class="marca__nombre"><b>AF</b> Carpinterías</span>
+    </a>
+
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="#capitulos">Capítulos</a></li>
+        <li><a href="#trabajos">Trabajos</a></li>
+        <li><a href="#tonos">Tonos</a></li>
+        <li><a href="#contactenos">Contáctenos</a></li>
+      </ul>
+    </nav>
+
+    <div class="cabecera__acciones">
+      <div class="luces" role="group" aria-label="Atmósfera de la página">
+        <button type="button" class="luces__opcion" data-luz-opcion="natural" aria-pressed="false" aria-label="Luz natural" title="Luz natural">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/></svg>
+          <span>Natural</span>
+        </button>
+        <button type="button" class="luces__opcion" data-luz-opcion="calida" aria-pressed="true" aria-label="Luz cálida" title="Luz cálida">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10l3 9H4zM12 13v6M8 20h8M9 16.5l-1 1.5M15 16.5l1 1.5"/></svg>
+          <span>Cálida</span>
+        </button>
+      </div>
+
+      <button type="button" class="menu-boton" data-menu-abrir aria-expanded="false" aria-controls="menu-panel" aria-haspopup="dialog">
+        <span class="menu-boton__rayas" aria-hidden="true"></span>
+        <span>Menú</span>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="cajon" id="menu-panel" aria-label="Menú de navegación">
+    <div class="cajon__interior">
+      <button type="button" class="cajon__cerrar" data-menu-cerrar>Cerrar <span aria-hidden="true">✕</span></button>
+      <nav aria-label="Menú">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#capitulos">Capítulos</a></li>
+          <li><a href="#trabajos">Trabajos</a></li>
+          <li><a href="#tonos">Tonos</a></li>
+          <li><a href="#contactenos">Contáctenos</a></li>
+        </ul>
+      </nav>
+      <p class="cajon__lema">DISEÑO • CALIDAD • A MEDIDA</p>
+    </div>
+  </dialog>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- INICIO -->
+    <section class="portada" id="inicio" aria-labelledby="titulo-inicio" tabindex="-1">
+      <div class="portada__escena" aria-hidden="true">
+        <div class="listones"></div>
+        <div class="haz"></div>
+        <div class="foco"></div>
+      </div>
+
+      <div class="portada__texto">
+        <p class="antetitulo">Diseño • Calidad • A medida</p>
+        <h1 id="titulo-inicio">Muebles a medida, <em>bien terminados.</em></h1>
+        <p class="portada__bajada">Carpintería pensada para cada ambiente, con diseños con estilo y terminaciones de calidad.</p>
+        <div class="acciones">
+          <a class="boton boton--lleno" href="#contactenos">Contanos tu idea</a>
+          <a class="boton" href="#trabajos">Ver trabajos</a>
+        </div>
+      </div>
+
+      <figure class="vitrina">
+        <div class="vitrina__marco">
+          <div class="vitrina__paspartu">
+            <picture>
+              <source type="image/webp" srcset="../../assets/gallery/rincon-obra-terminada-02-800.webp 800w, ../../assets/gallery/rincon-obra-terminada-02-1600.webp 1600w" sizes="(max-width: 61.99rem) 92vw, 52vw">
+              <img src="../../assets/gallery/rincon-obra-terminada-02-1600.jpg" srcset="../../assets/gallery/rincon-obra-terminada-02-800.jpg 800w, ../../assets/gallery/rincon-obra-terminada-02-1600.jpg 1600w" sizes="(max-width: 61.99rem) 92vw, 52vw" width="1600" height="900" alt="Vista frontal del Bar El Rincón Cultural terminado, con cielorraso curvo de madera, mesas y mostrador con vitrina" fetchpriority="high">
+            </picture>
+          </div>
+        </div>
+        <figcaption class="vitrina__placa"><b>Bar El Rincón Cultural</b> <span>Obra terminada · Diciembre de 2026</span></figcaption>
+      </figure>
+
+      <a class="portada__seguir" href="#capitulos"><span>Tres capítulos</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <!-- CAPÍTULOS -->
+    <section class="capitulos" id="capitulos" aria-labelledby="titulo-capitulos" tabindex="-1">
+      <header class="encabezado">
+        <p class="antetitulo">Nuestro lema, por capítulos</p>
+        <h2 id="titulo-capitulos">Tres ideas detrás de cada mueble</h2>
+      </header>
+
+      <div class="relato" data-relato>
+        <nav class="indice" aria-label="Capítulos">
+          <ol>
+            <li><a href="#cap-diseno" data-indice="cap-diseno" aria-current="step"><span class="indice__num" aria-hidden="true">I</span><span>Diseño</span></a></li>
+            <li><a href="#cap-calidad" data-indice="cap-calidad"><span class="indice__num" aria-hidden="true">II</span><span>Calidad</span></a></li>
+            <li><a href="#cap-medida" data-indice="cap-medida"><span class="indice__num" aria-hidden="true">III</span><span>A Medida</span></a></li>
+          </ol>
+          <div class="indice__avance" aria-hidden="true"><i data-avance></i></div>
+        </nav>
+
+        <div class="relato__capitulos">
+
+          <article class="capitulo" id="cap-diseno" tabindex="-1" aria-labelledby="h-diseno">
+            <figure class="lamina">
+              <div class="lamina__marco">
+                <svg class="plano" viewBox="0 0 800 640" role="img" aria-label="Dibujo ilustrativo de un mueble de pared con estantes, puertas y líneas de composición">
+                  <g class="plano__guias">
+                    <path d="M40 120H760M40 420H760M40 560H760M120 60V600M680 60V600M400 60V600"/>
+                    <circle cx="400" cy="340" r="250"/>
+                  </g>
+                  <g class="plano__madera">
+                    <rect x="120" y="120" width="140" height="300"/>
+                    <rect x="400" y="420" width="140" height="120"/>
+                    <rect x="540" y="206" width="140" height="16"/>
+                  </g>
+                  <g class="plano__lineas">
+                    <path pathLength="1" d="M120 120H680V540H120Z"/>
+                    <path pathLength="1" d="M260 120V540M120 420H680M400 420V540M540 420V540"/>
+                    <path pathLength="1" d="M260 214H680M260 318H540M540 214V420M540 300H680"/>
+                    <path pathLength="1" d="M140 540V560M660 540V560M60 560H740"/>
+                  </g>
+                  <g class="plano__detalles">
+                    <path d="M240 250V300M242 466H258M378 466H394M406 466H422M518 466H534M546 466H562"/>
+                    <path d="M330 214v-44c0-10 26-10 26 0v44M366 214v-66h16v66M452 318c-6-22 4-30 4-40h16c0 10 10 18 4 40zM590 300v-52h12v52M606 300l12-50 11 3-12 47"/>
+                  </g>
+                </svg>
+              </div>
+              <figcaption>Ilustración: composición y proporciones</figcaption>
+            </figure>
+            <div class="capitulo__texto">
+              <p class="capitulo__num">Capítulo I · Diseño</p>
+              <h3 id="h-diseno">Primero, el lugar.</h3>
+              <p>Un mueble se piensa junto con el ambiente que lo recibe: cómo entra la luz, por dónde se circula, qué se guarda y qué conviene dejar a la vista.</p>
+              <p>El diseño ordena todo eso en una pieza que se ve bien y se usa mejor.</p>
+              <ul class="claves"><li>Proporción</li><li>Uso</li><li>Estilo</li></ul>
+            </div>
+          </article>
+
+          <article class="capitulo" id="cap-calidad" tabindex="-1" aria-labelledby="h-calidad">
+            <figure class="lamina">
+              <div class="lamina__marco">
+                <div class="junta" role="img" aria-label="Ilustración de cerca de dos piezas de madera unidas en esquina">
+                  <i class="junta__pieza junta__pieza--arriba"></i>
+                  <i class="junta__pieza junta__pieza--lado"></i>
+                  <i class="junta__union"></i>
+                  <i class="junta__luz"></i>
+                </div>
+              </div>
+              <figcaption>Ilustración: detalle de una unión</figcaption>
+            </figure>
+            <div class="capitulo__texto">
+              <p class="capitulo__num">Capítulo II · Calidad</p>
+              <h3 id="h-calidad">La terminación se nota de cerca.</h3>
+              <p>Un canto prolijo, una unión bien resuelta, una superficie pareja al tacto. Son detalles chicos que se ven y se sienten todos los días.</p>
+              <p>Por eso la terminación no es un agregado del final: forma parte del diseño desde el principio.</p>
+              <ul class="claves"><li>Cantos</li><li>Uniones</li><li>Superficies</li></ul>
+            </div>
+          </article>
+
+          <article class="capitulo" id="cap-medida" tabindex="-1" aria-labelledby="h-medida">
+            <figure class="lamina">
+              <div class="lamina__marco">
+                <svg class="plano" viewBox="0 0 800 640" role="img" aria-label="Ilustración de una biblioteca ajustada a un hueco con techo inclinado, con líneas de ancho y alto">
+                  <g class="plano__guias">
+                    <path d="M60 80V600M740 40V600M40 560H760"/>
+                  </g>
+                  <g class="plano__madera">
+                    <path d="M180 250L640 112V560H180Z"/>
+                  </g>
+                  <g class="plano__hueco">
+                    <path d="M200 260L330 221V308H200ZM344 217L476 177V308H344ZM490 173L620 134V308H490ZM200 322H330V430H200ZM344 322H620V430H344ZM200 444H406V540H200ZM420 444H620V540H420Z"/>
+                  </g>
+                  <g class="plano__lineas">
+                    <path pathLength="1" d="M160 560V240L660 90V560Z"/>
+                    <path pathLength="1" d="M180 250L640 112V560H180Z"/>
+                  </g>
+                  <g class="plano__detalles">
+                    <path d="M160 600H660M160 588v24M660 588v24M706 90V560M694 90h24M694 560h24"/>
+                    <path d="M278 468h50M495 468h50"/>
+                  </g>
+                  <g class="plano__rotulos">
+                    <rect x="335" y="576" width="150" height="48"/>
+                    <text x="410" y="607" text-anchor="middle">ancho</text>
+                    <rect x="682" y="265" width="48" height="120"/>
+                    <text transform="translate(706 325) rotate(-90)" y="7" text-anchor="middle">alto</text>
+                  </g>
+                </svg>
+              </div>
+              <figcaption>Ilustración: un mueble que sigue al espacio</figcaption>
+            </figure>
+            <div class="capitulo__texto">
+              <p class="capitulo__num">Capítulo III · A Medida</p>
+              <h3 id="h-medida">El mueble se adapta al espacio, no al revés.</h3>
+              <p>Rincones, desniveles, techos inclinados o paredes que no son del todo rectas: cada ambiente tiene lo suyo.</p>
+              <p>Trabajar a medida es aprovecharlo como está y responder a la forma en que vivís en él.</p>
+              <ul class="claves"><li>Cada ambiente</li><li>Cada uso</li><li>Cada estilo</li></ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABAJOS -->
+    <section class="trabajos" id="trabajos" aria-labelledby="titulo-trabajos" tabindex="-1">
+      <header class="encabezado">
+        <p class="antetitulo">Trabajos · Fotos reales de obra</p>
+        <h2 id="titulo-trabajos">Bar El Rincón Cultural</h2>
+        <p>Un bar y café en un centro comercial, obra de diciembre de 2026. Filtrá por etapa y tocá una foto para verla en grande. Más adelante se van a sumar otros trabajos.</p>
+      </header>
+
+      <div class="filtros" role="group" aria-label="Filtrar las fotos de la obra" data-filtros></div>
+      <p class="solo-lectores" role="status" data-conteo></p>
+      <ul class="galeria" data-galeria></ul>
+      <noscript><p class="aviso-sin-js">Para ver la galería de trabajos necesitás activar JavaScript en tu navegador.</p></noscript>
+    </section>
+
+    <!-- TONOS -->
+    <section class="tonos" id="tonos" aria-labelledby="titulo-tonos" tabindex="-1">
+      <header class="encabezado">
+        <p class="antetitulo">Explorador de tonos</p>
+        <h2 id="titulo-tonos">¿Qué tono imaginás?</h2>
+        <p>Elegí una muestra y mirá cómo cambia el ambiente de la página.</p>
+      </header>
+
+      <div class="muestrario">
+        <div class="tabla" aria-hidden="true">
+          <div class="tabla__cara"></div>
+          <div class="tabla__canto"></div>
+        </div>
+
+        <div class="muestrario__panel">
+          <div class="muestrario__ficha" aria-live="polite" aria-atomic="true">
+            <h3 data-tono-nombre>Roble</h3>
+            <p data-tono-texto>Un tono medio y cálido. Tiene presencia sin recargar y combina con facilidad con blancos, negros y metales.</p>
+          </div>
+
+          <fieldset class="muestras">
+            <legend>Elegí un tono</legend>
+            <label class="muestra" data-tono-muestra="claro">
+              <input type="radio" name="tono" value="claro">
+              <span class="muestra__chip" aria-hidden="true"></span>
+              <span class="muestra__nombre">Tono claro</span>
+            </label>
+            <label class="muestra" data-tono-muestra="miel">
+              <input type="radio" name="tono" value="miel">
+              <span class="muestra__chip" aria-hidden="true"></span>
+              <span class="muestra__nombre">Miel</span>
+            </label>
+            <label class="muestra" data-tono-muestra="roble">
+              <input type="radio" name="tono" value="roble" checked>
+              <span class="muestra__chip" aria-hidden="true"></span>
+              <span class="muestra__nombre">Roble</span>
+            </label>
+            <label class="muestra" data-tono-muestra="nogal">
+              <input type="radio" name="tono" value="nogal">
+              <span class="muestra__chip" aria-hidden="true"></span>
+              <span class="muestra__nombre">Nogal</span>
+            </label>
+            <label class="muestra" data-tono-muestra="oscuro">
+              <input type="radio" name="tono" value="oscuro">
+              <span class="muestra__chip" aria-hidden="true"></span>
+              <span class="muestra__nombre">Tono oscuro</span>
+            </label>
+          </fieldset>
+
+          <p class="muestrario__nota">Muestra ilustrativa de tonos. No indica materiales ni terminaciones disponibles.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTÁCTENOS -->
+    <section class="contacto" id="contactenos" aria-labelledby="titulo-contacto" tabindex="-1">
+      <div class="contacto__intro">
+        <p class="antetitulo">Hablemos de tu espacio</p>
+        <h2 id="titulo-contacto">Contáctenos</h2>
+        <p>Contanos qué querés resolver y para qué ambiente. Si tenés medidas aproximadas o una idea de estilo, sumalas en el mensaje.</p>
+
+        <dl class="datos">
+          <div><dt>Correo</dt><dd>a confirmar</dd></div>
+          <div><dt>WhatsApp</dt><dd>a confirmar</dd></div>
+          <div><dt>Zona de trabajo</dt><dd>a confirmar</dd></div>
+        </dl>
+        <p class="datos__nota">Consultas por correo o WhatsApp · Datos de contacto a confirmar</p>
+      </div>
+
+      <div class="contacto__caja">
+        <noscript><p class="aviso-sin-js">El formulario necesita JavaScript. Activalo en tu navegador para poder enviar tu consulta.</p></noscript>
+
+        <form class="formulario" data-formulario novalidate>
+          <p class="formulario__ayuda">Los campos con <span aria-hidden="true">*</span><span class="solo-lectores">asterisco</span> son obligatorios.</p>
+
+          <div class="campo">
+            <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="error-nombre">
+            <p class="campo__error" id="error-nombre"></p>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico <span aria-hidden="true">*</span></label>
+            <input id="correo" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="error-correo">
+            <p class="campo__error" id="error-correo"></p>
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Teléfono / WhatsApp <small>(opcional)</small></label>
+            <input id="telefono" name="telefono" type="tel" autocomplete="tel">
+          </div>
+
+          <div class="campo">
+            <label for="espacio">Tipo de espacio</label>
+            <select id="espacio" name="espacio" data-espacios>
+              <option value="">Elegí una opción</option>
+              <option>Cocinas</option>
+              <option>Vestidores y placares</option>
+              <option>Living</option>
+              <option>Dormitorios</option>
+              <option>Baños</option>
+              <option>Espacios de trabajo</option>
+              <option>Local comercial</option>
+              <option value="Otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="campo campo--ancho">
+            <label for="mensaje">Mensaje <span aria-hidden="true">*</span></label>
+            <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Contanos qué necesitás" aria-describedby="error-mensaje"></textarea>
+            <p class="campo__error" id="error-mensaje"></p>
+          </div>
+
+          <div class="trampa" aria-hidden="true">
+            <label for="botcheck">No completar este campo</label>
+            <input id="botcheck" name="botcheck" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="campo--ancho">
+            <button type="submit" class="boton boton--lleno" data-enviar disabled>Enviar consulta</button>
+          </div>
+        </form>
+
+        <div class="respuesta" data-respuesta tabindex="-1" hidden>
+          <p data-respuesta-texto></p>
+          <p class="respuesta__nota" data-respuesta-nota hidden>El correo de destino todavía está a confirmar, así que vas a tener que completarlo antes de enviar.</p>
+          <a class="boton boton--lleno" data-mailto href="mailto:">Abrir mi correo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <img src="../../assets/logo/emblem-mark-light.png" alt="" width="411" height="498" loading="lazy">
+    <p>AF Carpinterías · DISEÑO • CALIDAD • A MEDIDA</p>
+    <a href="../../index.html">← Todos los conceptos</a>
+  </footer>
+
+  <dialog class="visor" data-visor aria-label="Vista ampliada">
+    <div class="visor__barra">
+      <p class="visor__contador" data-visor-contador aria-live="polite"></p>
+      <button type="button" class="visor__boton" data-visor-cerrar>Cerrar <span aria-hidden="true">✕</span></button>
+    </div>
+    <figure class="visor__figura">
+      <div class="visor__imagen" data-visor-imagen></div>
+      <figcaption data-visor-epigrafe></figcaption>
+    </figure>
+    <div class="visor__controles">
+      <button type="button" class="visor__boton" data-visor-anterior><span aria-hidden="true">←</span> Anterior</button>
+      <button type="button" class="visor__boton" data-visor-siguiente>Siguiente <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+
+  <script src="js/gallery-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+/* Página de presentación de los seis conceptos */
+@font-face { font-family: "Cormorant Garamond"; src: url("../assets/fonts/CormorantGaramond-Variable.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Manrope"; src: url("../assets/fonts/Manrope-Variable.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
+
+:root {
+  --crema: #F2EBE5;
+  --papel: #FAF7F3;
+  --carbon: #22201E;
+  --suave: #57504A;
+  --roble: #966F52;        /* filetes */
+  --roble-texto: #745238;  /* texto chico sobre crema (AA) */
+  --linea: rgb(34 32 30 / .16);
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Manrope", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--crema); color: var(--carbon); font: 400 1rem/1.65 var(--sans); }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, dl, dd, ol { margin: 0; padding: 0; }
+h1, h2 { font-family: var(--serif); font-weight: 500; line-height: 1.08; text-wrap: balance; }
+p, dd { text-wrap: pretty; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--roble-texto); outline-offset: 3px; }
+#propuestas:focus { outline: none; }
+
+.contenedor { width: min(1240px, 100% - 2 * clamp(20px, 5vw, 72px)); margin-inline: auto; }
+.solo-lectores { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sin-corte { white-space: nowrap; }
+.saltar { position: absolute; left: 12px; top: 12px; z-index: 5; padding: 10px 16px; background: var(--carbon); color: var(--papel); translate: 0 -200%; }
+.saltar:focus { translate: 0 0; }
+
+/* ---------- Portada ---------- */
+.portada { display: grid; gap: 28px; justify-items: center; text-align: center; padding-block: 40px 36px; border-bottom: 3px double var(--carbon); }
+/* El archivo del logo trae mucho margen transparente: se recorta acá, sin tocar el original. */
+.marca { position: relative; width: min(210px, 60%); aspect-ratio: 940 / 910; overflow: hidden; }
+.marca img { position: absolute; width: 133.4%; max-width: none; left: -16.7%; top: -17%; }
+.lema { font-size: .72rem; font-weight: 700; letter-spacing: .2em; color: var(--roble-texto); }
+h1 { font-size: clamp(2.45rem, 6.4vw, 5rem); letter-spacing: -.012em; margin-block: 14px 20px; }
+.bajada { max-width: 54ch; margin-inline: auto; font-size: 1.05rem; color: var(--suave); }
+
+@media (min-width: 860px) {
+  .portada { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 64px; justify-items: start; text-align: left; padding-block: 72px 60px; }
+  .portada__texto { grid-column: 1; grid-row: 1; }
+  .marca { grid-column: 2; grid-row: 1; width: clamp(230px, 24vw, 310px); }
+  .bajada { margin-inline: 0; }
+}
+
+/* ---------- La obra ---------- */
+.obra { display: grid; gap: 20px; padding-block: 36px; border-bottom: 1px solid var(--carbon); }
+.obra h2 { margin-bottom: 8px; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 600; }
+.obra p { max-width: 62ch; color: var(--suave); }
+.obra__fotos { display: grid; gap: 12px; }
+.obra__fotos figure { margin: 0; min-width: 0; }
+.obra__fotos picture { display: block; }
+.obra__fotos img { width: 100%; height: auto; }
+@media (min-width: 720px) { .obra__fotos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+
+/* ---------- Tarjetas ---------- */
+.grilla { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; padding-block: 48px; }
+@media (min-width: 820px) {
+  .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 36px; padding-block: 64px; }
+}
+.tarjeta { position: relative; display: flex; flex-direction: column; background: var(--papel); border: 1px solid var(--linea); transition: translate .3s ease, box-shadow .3s ease, border-color .3s ease; }
+.tarjeta__vista { overflow: hidden; border-bottom: 1px solid var(--linea); aspect-ratio: 16 / 10; }
+.tarjeta__vista img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: scale .6s ease; }
+.tarjeta__texto { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: clamp(20px, 2.6vw, 32px); }
+.tarjeta h2 { font-size: clamp(1.75rem, 2.8vw, 2.25rem); font-weight: 600; }
+.tarjeta__numero { margin-right: .35em; font-family: var(--sans); font-size: .8rem; font-weight: 700; color: var(--roble-texto); vertical-align: .55em; font-variant-numeric: tabular-nums; }
+.tarjeta p { color: var(--suave); }
+.tarjeta dl { width: 100%; padding-top: 16px; border-top: 1px solid var(--linea); }
+.tarjeta dt { margin-bottom: 4px; font-size: .68rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--roble-texto); }
+.tarjeta dd { font-size: .93rem; }
+.tarjeta__enlace { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; margin-top: auto; padding: 0 22px; border: 1px solid var(--carbon); font-size: .85rem; font-weight: 700; text-decoration: none; transition: background-color .25s ease, color .25s ease; }
+/* Toda la tarjeta responde al clic */
+.tarjeta__enlace::after { content: ""; position: absolute; inset: 0; }
+.tarjeta:hover { border-color: var(--roble); box-shadow: 0 24px 40px -28px rgb(60 38 22 / .55); translate: 0 -4px; }
+.tarjeta:hover .tarjeta__vista img { scale: 1.025; }
+.tarjeta:hover .tarjeta__enlace, .tarjeta__enlace:focus-visible { background: var(--carbon); color: var(--papel); }
+.tarjeta:has(.tarjeta__enlace:focus-visible) { outline: 3px solid var(--roble-texto); outline-offset: 4px; }
+
+/* ---------- Nota y pie ---------- */
+.nota { display: grid; gap: 24px; padding-block: 36px; border-block: 1px solid var(--carbon); }
+.nota h2 { font-size: 1.9rem; }
+.nota h3 { margin-bottom: 6px; font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--roble-texto); }
+.nota p { color: var(--suave); font-size: .95rem; }
+@media (min-width: 820px) { .nota { grid-template-columns: 1fr 1.4fr 1.4fr; gap: 36px; } }
+
+.pie { padding-block: 32px 48px; text-align: center; font-size: .8rem; }
+.pie p { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; }
+.pie span { color: var(--roble-texto); font-weight: 700; letter-spacing: .14em; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .tarjeta:hover { translate: none; }
+  .tarjeta:hover .tarjeta__vista img { scale: none; }
+}
